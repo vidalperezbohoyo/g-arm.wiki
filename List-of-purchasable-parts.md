@@ -1,4 +1,4 @@
-| Part                                   | Quantity | Price |
+| Part                                   | Quantity | Total price |
 | -------------------------------------- | -------- | ----- |
 | Nema 17 Motor 17HS24-2104S             | 3        | €56   |
 | TMC2209 Controller                     | 3        | €10   |
