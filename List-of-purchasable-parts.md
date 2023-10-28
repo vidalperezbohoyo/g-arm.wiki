@@ -12,4 +12,4 @@
 | GT2 Belt (6mm Length: 280mm)          | 1        | €1.8  |
 | 24V 4010 Fan                          | 1        | €2    |
 | D20H15mm 3KG 24V Electromagnet         | 1        | €3    |
-| PLA/PETG 1Kg Printing Material         | 1        | €22   |
+| PLA 1Kg Printing Material         | 1        | €22   |
