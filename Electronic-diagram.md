@@ -1,2 +1,2 @@
 ![Diagram](https://github.com/vidalperezbohoyo/g-arm/blob/4b1ec06b9c2a606c4f7caf65d172b5a5d4f2c8b7/documentation/electronics.png)
-![Motors](https://github.com/vidalperezbohoyo/g-arm/blob/d2417c1d78279da0d30a3303ce53869f4c0ad0bd/documentation/motors_names.png)
+![Motors](https://github.com/vidalperezbohoyo/g-arm/documentation/motors_names.png)
