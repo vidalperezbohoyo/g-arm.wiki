@@ -1,0 +1,1 @@
+![Diagram](https://github.com/vidalperezbohoyo/g-arm/blob/4b1ec06b9c2a606c4f7caf65d172b5a5d4f2c8b7/documentation/electronics.png)
